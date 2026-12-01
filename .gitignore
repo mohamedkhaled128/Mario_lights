@@ -1,0 +1,22 @@
+# Visual Studio user and generated files
+.vs/
+**/.vs/
+**/*.user
+**/*.suo
+**/*.VC.db
+**/*.VC.VC.opendb
+**/Debug/
+**/Release/
+**/x64/
+**/Win32/
+**/ipch/
+**/*.obj
+**/*.pdb
+**/*.ilk
+**/*.pch
+**/*.tlog/
+**/*.log
+**/*.exe
+**/*.dll
+**/*.lastbuildstate
+
